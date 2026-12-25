@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+venv/
+*.vhd
+*.vhdx
+*.dd
+*.img
+*.001
+generated_reports/
